@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pymongo
+python-dotenv
+pydantic
+pydantic-settings
+pydantic[email]
+passlib[bcrypt]
+python-jose[cryptography]
+httpx
+motor

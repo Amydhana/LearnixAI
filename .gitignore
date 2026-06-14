@@ -1,0 +1,21 @@
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Python
+venv/
+backend/venv/
+__pycache__/
+backend/__pycache__/
+
+# Environment variables
+.env
+frontend/.env
+backend/.env
+
+# Build files
+dist/
+build/
+
+# Python cache
+*.pyc
